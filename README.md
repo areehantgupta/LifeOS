@@ -4,7 +4,7 @@ A personal task manager that actually thinks about your time. It knows your proj
 
 ```
 $ python3 main.py next 40
-  3  Polish and submit (RSI)   due fri   40 min   utility 9.1
+  3  Polish and submit essay   due fri   40 min   utility 9.1
   7  Read ch4 + notes          due mon   35 min   utility 6.4
 ```
 
